@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.raw
+*.log
+*.net
+models/C5_models.txt
