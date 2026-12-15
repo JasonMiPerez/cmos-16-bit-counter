@@ -8,7 +8,7 @@ An Electric VLSI schematic and physical layout for a 16-bit up/down counter, wit
 
 ## Contributors
 
-I and Yusuf Dirawi collaborated on this course project. We each created a schematic and layout.
+Yusuf Dirawi and I collaborated on this course project. We each created a schematic and layout.
 
 ## Repository contents
 
@@ -17,7 +17,9 @@ I and Yusuf Dirawi collaborated on this course project. We each created a schema
 - `assets/counter-layout.png` — historical image of the layout.
 - `tests/check_artifacts.py` — dependency-free structural checks.
 
-Open the JELIB in Electric VLSI 9.08 or a compatible version and inspect the `16BITCOUNTER{sch}` and `16BITCOUNTER{lay}` cells. Electric is not bundled, and opening this copy has not been tested in a fresh installation.
+Open the JELIB in Electric VLSI 9.08 or a compatible version and inspect the `16BITCOUNTER{sch}` and `16BITCOUNTER{lay}` cells.
+
+To run the SPICE deck from `hardware/`, supply a compatible C5 model file at `hardware/models/C5_models.txt` defining `NMOS` and `PMOS`. The model file is not included.
 
 To check the retained artifacts with Python 3:
 
@@ -28,7 +30,7 @@ python tests/check_artifacts.py
 Expected output includes:
 
 ```text
-PASS: 2 Electric cells; 16 Q/QB exports; 425 NMOS + 425 PMOS; relative model include
+PASS: 2 Electric cells; 16 Q/QB pairs; 425 NMOS + 425 PMOS; relative model include
 ```
 
 This checks file structure and named exports; it does **not** simulate the circuit or verify that it counts correctly.

@@ -1,4 +1,4 @@
-"""Check recovered artifact structure; this is not a circuit simulation."""
+"""Check Electric exports and netlist structure without simulating the circuit."""
 from pathlib import Path
 import re
 
@@ -21,5 +21,5 @@ assert '.include "models/C5_models.txt"' in deck
 assert not re.search(r'(?i)(?:[a-z]:\\|/users/)', deck)
 assert not re.search(r'(?i)(?:[a-z]:\\|/users/)', jelib)
 assert jelib.count('models/C5_models.txt') == 2
-print('PASS: 2 Electric cells; 16 Q/QB exports; 425 NMOS + 425 PMOS; relative model include')
+print('PASS: 2 Electric cells; 16 Q/QB pairs; 425 NMOS + 425 PMOS; relative model include')
 print('Static file checks only: no circuit simulation, DRC, well check, or timing validation.')

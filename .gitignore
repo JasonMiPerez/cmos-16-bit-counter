@@ -4,3 +4,4 @@ __pycache__/
 *.log
 *.net
 models/C5_models.txt
+hardware/models/C5_models.txt
